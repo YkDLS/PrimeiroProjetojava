@@ -67,7 +67,7 @@ public class Main {
                         saldoAtual -= valorTransfere;
                         break;
                     case 4:
-                        System.out.println("Nenhuma ação realizada, até logo!!");
+                        System.out.println("\n Nenhuma ação realizada, até logo!!");
                         break;
                     default:
                         System.out.println(" \nInválido! Digite novamente \n");
